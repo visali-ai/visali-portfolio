@@ -39,9 +39,9 @@ footer{padding:25px 0;border-top:1px solid var(--line);display:flex;justify-cont
 <g opacity=".16" stroke="#202124" fill="none"><path d="M390 470H865"/><path d="M430 120V470"/></g>
 <text x="435" y="78" fill="#8A8374" font-family="Inter,Arial,sans-serif" font-size="10" letter-spacing="2">THE NEXT STAGE STARTS HERE</text>
 <!-- Trajectory rises from the first spark and deliberately continues beyond 100 -->
-<path d="M430 445 C505 424 530 365 600 340 S690 260 730 220 S790 135 860 70" fill="none" stroke="#D9A900" stroke-opacity=".16" stroke-width="22" stroke-linecap="round" filter="url(#launchGlow)"/>
-<path d="M430 445 C505 424 530 365 600 340 S690 260 730 220 S790 135 860 70" fill="none" stroke="url(#launchGold)" stroke-width="4" stroke-linecap="round"/>
-<path d="M430 445 C505 424 530 365 600 340 S690 260 730 220 S790 135 860 70" fill="none" stroke="#202124" stroke-opacity=".45" stroke-width="1.3" stroke-dasharray="2 10"/>
+<path d="M430 445 C500 435 548 365 600 340 C660 315 690 255 730 220 C780 174 800 112 860 70" fill="none" stroke="#D9A900" stroke-opacity=".16" stroke-width="22" stroke-linecap="round" filter="url(#launchGlow)"/>
+<path d="M430 445 C500 435 548 365 600 340 C660 315 690 255 730 220 C780 174 800 112 860 70" fill="none" stroke="url(#launchGold)" stroke-width="4" stroke-linecap="round"/>
+<path d="M430 445 C500 435 548 365 600 340 C660 315 690 255 730 220 C780 174 800 112 860 70" fill="none" stroke="#202124" stroke-opacity=".45" stroke-width="1.3" stroke-dasharray="2 10"/>
 <!-- Milestone markers -->
 <g font-family="Inter,Arial,sans-serif" fill="#202124">
  <circle cx="430" cy="445" r="7" fill="#202124" stroke="#F4C542" stroke-width="3"/><text x="410" y="410" font-size="40" font-weight="650">0</text><text x="410" y="474" font-size="9" letter-spacing="1.5">BEGIN</text>
@@ -49,7 +49,7 @@ footer{padding:25px 0;border-top:1px solid var(--line);display:flex;justify-cont
  <circle cx="730" cy="220" r="7" fill="#202124" stroke="#F4C542" stroke-width="3"/><text x="690" y="185" font-size="38" font-weight="650">100</text><text x="690" y="249" font-size="9" letter-spacing="1.5">SCALE</text>
 </g>
 <!-- Stylised rocket at the leading edge -->
-<g transform="translate(832 92) rotate(43)">
+<g transform="translate(832 92) rotate(43) scale(1.22)">
  <ellipse cx="0" cy="20" rx="8" ry="24" fill="#F4C542" opacity=".24" filter="url(#launchGlow)"/>
  <path d="M0 -35 C13 -22 16 -5 13 14 L0 29 L-13 14 C-16 -5 -13 -22 0 -35Z" fill="#202124" stroke="#D9A900" stroke-width="2"/>
  <circle cx="0" cy="-5" r="5" fill="#F4C542"/>
@@ -59,12 +59,12 @@ footer{padding:25px 0;border-top:1px solid var(--line);display:flex;justify-cont
 </g>
 <!-- Moving ignition spark follows the trajectory -->
 <circle r="6" fill="#202124" stroke="#F4C542" stroke-width="3">
- <animateMotion dur="7s" repeatCount="indefinite" path="M430 445 C505 424 530 365 600 340 S690 260 730 220 S790 135 860 70"/>
+ <animateMotion dur="7s" repeatCount="indefinite" path="M430 445 C500 435 548 365 600 340 C660 315 690 255 730 220 C780 174 800 112 860 70"/>
 </circle>
 <g fill="#D9A900"><circle cx="475" cy="270" r="3"/><circle cx="820" cy="355" r="3"/><circle cx="510" cy="170" r="2"/></g>
 <text x="755" y="42" fill="#8A8374" font-family="Inter,Arial,sans-serif" font-size="9" letter-spacing="1.5">BEYOND THE MILESTONE</text>
 <text x="50" y="520" fill="#6d685c" font-family="Inter,Arial,sans-serif" font-size="9" letter-spacing="2">START SMALL. BUILD MOMENTUM. KEEP RISING.</text>
-</svg><div class="visual-note">Build momentum. Keep moving.</div>
+</svg>
 </div>
 <div class="portrait-space" aria-label="Portrait area reserved for a future photo"><span>Portrait · coming soon</span></div>
 </div>
