@@ -10,7 +10,7 @@
 :root{--paper:#f5f2eb;--ink:#202923;--muted:#68736b;--green:#315b46;--lime:#b7c99a;--line:#d9ddd3;--white:#fffdf8}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 48px));margin:auto}
 header{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{font-size:15px;font-weight:750;letter-spacing:-.03em}.brand span{color:var(--green)}nav{display:flex;gap:30px;color:var(--muted);font-size:13px}nav a:hover{color:var(--green)}.contact{border:1px solid var(--green);padding:11px 17px;border-radius:30px;color:var(--green);font-size:12px;font-weight:650}
-.hero{min-height:650px;padding:54px 0 68px}.hero-stage{display:grid;grid-template-columns:minmax(0,3fr) minmax(180px,1fr);min-height:510px;border:1px solid #d9ddd3;border-radius:8px;overflow:hidden;background:#e9ece3}.climb-scene{position:relative;min-width:0;overflow:hidden;background:#081a2d}.climb-scene svg{display:block;width:100%;height:100%;min-height:510px}.portrait-space{position:relative;background:#101d2b;border-left:1px solid #d9ddd3;display:flex;align-items:center;justify-content:center;overflow:hidden}.portrait-space:before{content:"";position:absolute;inset:18px;border:1px dashed #43505a;border-radius:3px}.portrait-space span{position:relative;z-index:1;color:#9ba6aa;font-size:9px;letter-spacing:.16em;text-transform:uppercase;writing-mode:vertical-rl;transform:rotate(180deg)}.scene-copy{position:absolute;left:5.5%;top:10%;z-index:2;max-width:310px;pointer-events:none}.scene-copy .eyebrow{display:flex;align-items:center;gap:10px;text-transform:uppercase;letter-spacing:.16em;font-size:10px;font-weight:750;color:#e7bb68}.scene-copy .eyebrow:before{content:"";width:25px;height:1px;background:#e7bb68}.scene-copy h1{font-size:clamp(36px,4.1vw,58px);line-height:1.02;letter-spacing:-.07em;font-weight:560;margin:20px 0 12px;color:#f4f1e9}.scene-copy h1 em{font-family:Georgia,serif;font-weight:400;color:#e8b75a}.scene-copy p{max-width:310px;color:#c1cbd0;font-size:12px;line-height:1.7;margin:0}.trail{fill:none;stroke:#f7f5ee;stroke-width:3;stroke-linecap:round;stroke-dasharray:2 12;opacity:.95}.ridge-line{fill:none;stroke:#8fa28d;stroke-width:1.3;opacity:.65}.sun-disc{transform-origin:440px 112px;animation:sun-breathe 9s ease-in-out infinite alternate}.cloud-one{animation:cloud-drift 24s linear infinite alternate}.cloud-two{animation:cloud-drift 31s linear infinite alternate-reverse}.flag-cloth{transform-box:fill-box;transform-origin:left center;animation:flag-wave 2.8s ease-in-out infinite alternate}.climber-travel{offset-path:path("M 250 560 Q 330 493 402 465 T 510 388 T 610 305 T 700 235 T 765 174 Q 810 125 850 105 T 930 40");offset-rotate:0deg;animation:journey 22s linear infinite}.planted-flag{opacity:0;transform-box:fill-box;transform-origin:bottom center;animation:plant-flag 22s linear infinite}.flag-at-one{animation-name:plant-one}.flag-at-hundred{animation-name:plant-hundred}.beyond-flag{opacity:0;animation:beyond-flag 22s linear infinite}@keyframes plant-one{0%,32%{opacity:0;transform:scaleY(0)}36%,100%{opacity:1;transform:scaleY(1)}}@keyframes plant-hundred{0%,70%{opacity:0;transform:scaleY(0)}75%,100%{opacity:1;transform:scaleY(1)}}@keyframes beyond-flag{0%,88%{opacity:0;transform:translateY(8px)}94%,100%{opacity:1;transform:translateY(0)}}.climber-body{animation:climb-cycle 1.2s ease-in-out infinite alternate;transform-origin:center}.spark{animation:sparkle 3s ease-in-out infinite alternate}.visual-note{position:absolute;bottom:20px;left:5.5%;font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:#c2cbd0;z-index:2}@keyframes journey{0%{offset-distance:0%;opacity:1}88%{offset-distance:100%;opacity:1}94%{opacity:0}100%{offset-distance:0%;opacity:0}}@keyframes climb-cycle{to{transform:translateY(-2px) rotate(-1deg)}}@keyframes flag-wave{to{transform:rotate(-7deg)}}@keyframes sun-breathe{to{transform:scale(1.06);opacity:.72}}@keyframes cloud-drift{to{transform:translateX(28px)}}@keyframes sparkle{to{opacity:.35;transform:translateY(-5px)}}
+.hero{min-height:650px;padding:54px 0 68px}.hero-stage{display:grid;grid-template-columns:minmax(0,3fr) minmax(180px,1fr);min-height:510px;border:1px solid #d9ddd3;border-radius:8px;overflow:hidden;background:#e9ece3}.climb-scene{position:relative;min-width:0;overflow:hidden;background:#081a2d}.climb-scene svg{display:block;width:100%;height:100%;min-height:510px}.portrait-space{position:relative;background:#101d2b;border-left:1px solid #d9ddd3;display:flex;align-items:center;justify-content:center;overflow:hidden}.portrait-space:before{content:"";position:absolute;inset:18px;border:1px dashed #43505a;border-radius:3px}.portrait-space span{position:relative;z-index:1;color:#9ba6aa;font-size:9px;letter-spacing:.16em;text-transform:uppercase;writing-mode:vertical-rl;transform:rotate(180deg)}.scene-copy{position:absolute;left:5.5%;top:10%;z-index:2;max-width:310px;pointer-events:none}.scene-copy .eyebrow{display:flex;align-items:center;gap:10px;text-transform:uppercase;letter-spacing:.16em;font-size:10px;font-weight:750;color:#e7bb68}.scene-copy .eyebrow:before{content:"";width:25px;height:1px;background:#e7bb68}.scene-copy h1{font-size:clamp(36px,4.1vw,58px);line-height:1.02;letter-spacing:-.07em;font-weight:560;margin:20px 0 12px;color:#f4f1e9}.scene-copy h1 em{font-family:Georgia,serif;font-weight:400;color:#e8b75a}.scene-copy p{max-width:310px;color:#c1cbd0;font-size:12px;line-height:1.7;margin:0}.trail{fill:none;stroke:#f7f5ee;stroke-width:3;stroke-linecap:round;stroke-dasharray:2 12;opacity:.95}.ridge-line{fill:none;stroke:#8fa28d;stroke-width:1.3;opacity:.65}.sun-disc{transform-origin:440px 112px;animation:sun-breathe 9s ease-in-out infinite alternate}.cloud-one{animation:cloud-drift 24s linear infinite alternate}.cloud-two{animation:cloud-drift 31s linear infinite alternate-reverse}.flag-cloth{transform-box:fill-box;transform-origin:left center;animation:flag-wave 2.8s ease-in-out infinite alternate}.milestone-pulse circle{transform-box:fill-box;transform-origin:center;animation:milestone-glow 2.6s ease-in-out infinite alternate}.milestone-pulse circle:nth-child(2){animation-delay:.5s}.milestone-pulse circle:nth-child(3){animation-delay:1s}@keyframes milestone-glow{to{opacity:.65;filter:drop-shadow(0 0 8px #ffc04d)}}.spark{animation:sparkle 3s ease-in-out infinite alternate}.visual-note{position:absolute;bottom:20px;left:5.5%;font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:#c2cbd0;z-index:2}@keyframes flag-wave{to{transform:rotate(-7deg)}}@keyframes sun-breathe{to{transform:scale(1.06);opacity:.72}}@keyframes cloud-drift{to{transform:translateX(28px)}}@keyframes sparkle{to{opacity:.35;transform:translateY(-5px)}}
 .metrics{border-top:1px solid var(--line);border-bottom:1px solid var(--line);display:grid;grid-template-columns:repeat(3,1fr);padding:27px 0}.metric{padding:4px 30px;border-right:1px solid var(--line)}.metric:first-child{padding-left:0}.metric:last-child{border:0}.metric strong{display:block;font-family:Georgia,serif;font-size:35px;font-weight:400;letter-spacing:-.04em;color:var(--green)}.metric span{font-size:11px;color:var(--muted)}
 section{padding:105px 0}.section-head{display:grid;grid-template-columns:.7fr 1.3fr;gap:40px;margin-bottom:48px}.kicker{font-size:10px;text-transform:uppercase;letter-spacing:.16em;color:var(--green);font-weight:750}.section-head h2{font-size:clamp(34px,4vw,52px);line-height:1.08;letter-spacing:-.06em;font-weight:550;margin:0;max-width:650px}.section-head h2 em{font-family:Georgia,serif;font-weight:400;color:var(--green)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:var(--white);padding:30px;min-height:230px;border:1px solid #e8e6de;border-radius:5px}.card .num{font-size:10px;color:var(--green);letter-spacing:.12em}.card h3{font-size:20px;font-weight:600;letter-spacing:-.04em;margin:38px 0 12px}.card p{font-size:13px;line-height:1.7;color:var(--muted);margin:0}
 .experience{background:#e9ece3}.experience .section-head{margin-bottom:38px}.role{display:grid;grid-template-columns:190px 1fr;gap:28px;padding:25px 0;border-top:1px solid #cfd6ca}.role time{font-size:11px;color:var(--muted)}.role h3{font-size:19px;margin:0 0 7px;font-weight:600}.role p{margin:0;color:var(--muted);font-size:13px;line-height:1.7;max-width:720px}
@@ -28,73 +28,52 @@ footer{padding:25px 0;border-top:1px solid var(--line);display:flex;justify-cont
 <div class="hero-stage">
 <div class="climb-scene" aria-label="Continuous mountain-climbing animation">
 <div class="scene-copy"><div class="eyebrow">Growth · Marketing · Revenue</div><h1>Build from <em>zero.</em><br>Grow with<br>intention.</h1><p>I turn business goals into focused growth systems — connecting strategy, marketing and sales to create measurable revenue impact.</p></div>
-<svg viewBox="0 0 900 560" preserveAspectRatio="xMidYMid slice" role="img" aria-hidden="true">
+<svg viewBox="0 0 900 560" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A continuous growth journey from zero, to validation, to scale, and beyond">
 <defs>
- <linearGradient id="nightSky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#071426"/><stop offset=".55" stop-color="#122b40"/><stop offset="1" stop-color="#344b58"/></linearGradient>
- <linearGradient id="peakFar" x1=".1" y1="0" x2=".8" y2="1"><stop stop-color="#607887"/><stop offset=".45" stop-color="#304b5d"/><stop offset="1" stop-color="#172e40"/></linearGradient>
- <linearGradient id="peakNear" x1=".2" y1="0" x2=".6" y2="1"><stop stop-color="#466173"/><stop offset=".55" stop-color="#1c3548"/><stop offset="1" stop-color="#0a1b2b"/></linearGradient>
- <linearGradient id="goldTrail" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#f4a927"/><stop offset=".55" stop-color="#ffd36c"/><stop offset="1" stop-color="#fff0bd"/></linearGradient>
- <filter id="goldGlow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="6" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
- <filter id="haze"><feGaussianBlur stdDeviation="25"/></filter>
- <pattern id="rockGrain" width="48" height="38" patternUnits="userSpaceOnUse"><path d="M3 30l9-8 8 3M28 9l8-5 7 2M20 35l5-4" fill="none" stroke="#a9bac0" stroke-width=".7" opacity=".15"/></pattern>
+ <linearGradient id="journeySky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#071526"/><stop offset="1" stop-color="#142d40"/></linearGradient>
+ <linearGradient id="ridgeA" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#314b5b"/><stop offset="1" stop-color="#142b3c"/></linearGradient>
+ <linearGradient id="ridgeB" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#203c4d"/><stop offset="1" stop-color="#0b1c2b"/></linearGradient>
+ <linearGradient id="journeyGold" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#d9952c"/><stop offset=".5" stop-color="#ffd16a"/><stop offset="1" stop-color="#fff0bd"/></linearGradient>
+ <filter id="journeyGlow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="7" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="ambientGlow"><feGaussianBlur stdDeviation="32"/></filter>
+ <path id="growthPath" d="M300 492 C370 465 425 432 485 383 S600 306 660 257 S745 195 800 142 S860 86 925 44"/>
 </defs>
-<rect width="900" height="560" fill="url(#nightSky)"/>
-<ellipse cx="660" cy="230" rx="230" ry="150" fill="#d5a65b" opacity=".07" filter="url(#haze)"/>
-<g fill="#dce5e5" opacity=".55"><circle cx="590" cy="75" r="1.3"/><circle cx="760" cy="58" r="1"/><circle cx="830" cy="130" r="1.2"/><circle cx="470" cy="110" r="1"/><circle cx="720" cy="205" r="1.1"/><circle cx="540" cy="185" r=".9"/><circle cx="860" cy="260" r="1"/></g>
-<!-- distant mountain range -->
-<path d="M0 365L105 276 174 318 292 205 365 282 490 130 566 221 665 105 770 236 900 180V560H0Z" fill="#172f42" opacity=".95"/>
-<path d="M292 205l73 77-67-39-42 34zM490 130l77 91-74-49-54 45zM665 105l105 131-97-70-53 52z" fill="#9aabb0" opacity=".23"/>
-<!-- main mountain mass with rock faces -->
-<path d="M170 560L330 354 430 275 550 160 640 224 725 150 900 330V560Z" fill="url(#peakFar)"/>
-<path d="M550 160l90 64-76-24-68 70 38-88zM725 150l65 105-66-54-54 57 29-82z" fill="#b9c5c4" opacity=".27"/>
-<path d="M220 560L392 399 488 347 610 258 700 310 790 260 900 370V560Z" fill="url(#peakNear)"/>
-<path d="M0 0V560H160L180 0Z" fill="#061321" opacity=".7"/>
-<!-- left-side dark cliff silhouette -->
-<path d="M0 0H175L170 560H0Z" fill="#081827" opacity=".72"/>
-<g stroke="#2a4558" stroke-width="4" opacity=".8"><path d="M0 0L0 560M26 0L26 560M55 0L55 560M84 0L84 560M113 0L113 560M142 0L142 560M171 0L171 560"/><path d="M0 65L174 184M0 135L174 250M0 210L174 318M0 285L174 384M0 360L174 450"/></g>
-<!-- foreground ridge and subtle rock texture -->
-<path d="M0 500L145 460 258 488 370 430 470 449 580 375 690 395 790 325 900 350V560H0Z" fill="#10283a"/>
-<path d="M170 560L330 354 430 275 550 160 640 224 725 150 900 330V560Z" fill="url(#rockGrain)" opacity=".8"/>
-<path d="M250 560Q330 493 402 465T510 388T610 305T700 235T765 174Q810 125 850 105T930 40" fill="none" stroke="#ffb52e" stroke-width="16" opacity=".16" filter="url(#haze)"/>
-<path d="M250 560Q330 493 402 465T510 388T610 305T700 235T765 174Q810 125 850 105T930 40" fill="none" stroke="url(#goldTrail)" stroke-width="3.4" stroke-linecap="round" filter="url(#goldGlow)"/>
-<g filter="url(#goldGlow)"><circle cx="300" cy="520" r="7" fill="#fff3cf" stroke="#ffbf42" stroke-width="3"/><circle cx="510" cy="388" r="7" fill="#fff3cf" stroke="#ffbf42" stroke-width="3"/><circle cx="765" cy="174" r="7" fill="#fff3cf" stroke="#ffbf42" stroke-width="3"/></g>
-<!-- milestone flags appear after the climber reaches each point -->
-<g class="planted-flag flag-at-one"><path d="M510 388V335" stroke="#f6d58c" stroke-width="3"/><path d="M512 337L548 346L512 357Z" fill="#ffb52e"/></g>
-<g class="planted-flag flag-at-hundred"><path d="M765 174V103" stroke="#f6d58c" stroke-width="3"/><path d="M767 105L806 115L767 126Z" fill="#ffb52e"/></g>
-<g class="beyond-flag"><path d="M862 95V42" stroke="#f6d58c" stroke-width="3"/><path d="M864 44L898 53L864 64Z" fill="#ffb52e"/></g>
-<g font-family="Inter,Arial,sans-serif" font-weight="800" fill="#ffbd38"><text x="205" y="487" font-size="52">0</text><text x="435" y="340" font-size="52">1</text><text x="690" y="132" font-size="48">100</text></g>
-<g font-family="Inter,Arial,sans-serif" font-weight="650" fill="#f2f3f1" font-size="20"><text x="190" y="514">Build</text><text x="190" y="538">from Scratch</text><text x="385" y="367">Validate</text><text x="385" y="391">&amp; Prove</text><text x="692" y="160" font-size="18">Scale</text><text x="692" y="182" font-size="18">&amp; Grow</text></g>
-<!-- hiker: side-profile figure with pack, ponytail, hiking boots and green watch -->
-<g class="climber-travel">
- <g class="climber-body" stroke-linecap="round" stroke-linejoin="round">
-  <!-- backpack -->
-  <path d="M-13 4Q-25 9-23 27L-17 39-7 37-5 13Z" fill="#526c59" stroke="#263c36" stroke-width="2"/>
-  <path d="M-9 8Q-2 2 9 7L14 31 4 42-8 34Z" fill="#b97855" stroke="#202f2d" stroke-width="1.4"/>
-  <!-- torso and hiking shirt -->
-  <path d="M-7 8Q3 2 13 9L18 31 5 43-9 34-12 17Z" fill="#a9684e"/>
-  <path d="M-5 12L-1 34" stroke="#d99a72" stroke-width="2" opacity=".7"/>
-  <!-- leading arm reaching uphill -->
-  <path d="M10 13L23 22 35 16 43 9" fill="none" stroke="#c88e70" stroke-width="5"/>
-  <path d="M40 9L45 7" stroke="#c88e70" stroke-width="4"/>
-  <!-- trailing arm -->
-  <path d="M-8 16L-20 28-29 26" fill="none" stroke="#c88e70" stroke-width="5"/>
-  <!-- green watch -->
-  <path d="M-22 25l5 3" stroke="#91ad70" stroke-width="4"/>
-  <!-- bent rear leg -->
-  <path d="M-2 39L-13 53-27 63-37 61" fill="none" stroke="#d6d9d2" stroke-width="7"/>
-  <path d="M-38 61l-8 3 11 3" fill="#252f31" stroke="#252f31" stroke-width="2"/>
-  <!-- forward leg -->
-  <path d="M8 40L18 54 30 62 43 62" fill="none" stroke="#d6d9d2" stroke-width="7"/>
-  <path d="M42 60l10 3-2 4-13-1" fill="#252f31" stroke="#252f31" stroke-width="2"/>
-  <!-- neck, face and ponytail -->
-  <path d="M0 1L1 8" stroke="#bd8669" stroke-width="5"/>
-  <circle cx="1" cy="-9" r="10" fill="#c58c6e"/>
-  <path d="M-9-11Q-8-25 5-25 17-23 14-8L9-5Q5-16-8-9Z" fill="#171f25"/>
-  <path d="M10-15Q24-12 21-1Q19 7 12 7" fill="none" stroke="#171f25" stroke-width="5"/>
-  <path d="M-3-10q4 2 7 1" fill="none" stroke="#4b332b" stroke-width="1.2"/>
- </g>
+<rect width="900" height="560" fill="url(#journeySky)"/>
+<ellipse cx="700" cy="230" rx="240" ry="150" fill="#d59a45" opacity=".08" filter="url(#ambientGlow)"/>
+<g fill="#dce6e8" opacity=".5"><circle cx="585" cy="80" r="1.2"/><circle cx="750" cy="65" r="1"/><circle cx="835" cy="130" r="1.1"/><circle cx="480" cy="142" r=".9"/><circle cx="700" cy="115" r=".8"/><circle cx="860" cy="250" r="1"/></g>
+<!-- Quiet mountain silhouettes: atmosphere, not an illustration competing with the message -->
+<path d="M0 390L120 305 220 355 365 218 455 302 575 150 680 285 785 190 900 295V560H0Z" fill="#172f42" opacity=".9"/>
+<path d="M365 218l90 84-83-47-45 39zM575 150l105 135-101-76-59 57zM785 190l115 105-109-66-47 43z" fill="#8297a0" opacity=".17"/>
+<path d="M0 475L155 420 260 454 385 365 490 411 620 320 730 353 845 270 900 300V560H0Z" fill="url(#ridgeA)" opacity=".8"/>
+<path d="M0 520L170 470 280 493 430 420 540 456 680 374 790 397 900 342V560H0Z" fill="url(#ridgeB)"/>
+<!-- route glow and continuous route -->
+<use href="#growthPath" fill="none" stroke="#ffbd4b" stroke-width="17" opacity=".13" filter="url(#ambientGlow)"/>
+<use href="#growthPath" fill="none" stroke="url(#journeyGold)" stroke-width="3.5" stroke-linecap="round" filter="url(#journeyGlow)"/>
+<use href="#growthPath" fill="none" stroke="#fff4d4" stroke-width="1" stroke-linecap="round" stroke-dasharray="2 13" opacity=".8"/>
+<!-- milestone points -->
+<g class="milestone-pulse" filter="url(#journeyGlow)">
+ <circle cx="300" cy="492" r="7" fill="#fff4d4" stroke="#ffbd4b" stroke-width="3"/>
+ <circle cx="485" cy="383" r="7" fill="#fff4d4" stroke="#ffbd4b" stroke-width="3"/>
+ <circle cx="800" cy="142" r="7" fill="#fff4d4" stroke="#ffbd4b" stroke-width="3"/>
 </g>
-<text x="50" y="520" fill="#c2cbd0" opacity=".55" font-family="Inter,Arial,sans-serif" font-size="9" letter-spacing="2">A JOURNEY OF CONTINUOUS GROWTH</text>
+<!-- labels are deliberately clear and separated from the headline -->
+<g font-family="Inter,Arial,sans-serif">
+ <text x="245" y="447" fill="#ffc04d" font-size="43" font-weight="800">0</text>
+ <text x="245" y="469" fill="#f4f1e9" font-size="15" font-weight="600">Start</text>
+ <text x="440" y="335" fill="#ffc04d" font-size="43" font-weight="800">1</text>
+ <text x="440" y="357" fill="#f4f1e9" font-size="15" font-weight="600">Validate</text>
+ <text x="748" y="91" fill="#ffc04d" font-size="43" font-weight="800">100</text>
+ <text x="750" y="114" fill="#f4f1e9" font-size="15" font-weight="600">Scale</text>
+ <text x="820" y="205" fill="#f1d69b" font-size="11" letter-spacing="2" transform="rotate(-48 820 205)">ONGOING</text>
+</g>
+<!-- one moving point carries the story beyond every milestone -->
+<g filter="url(#journeyGlow)">
+ <circle r="12" fill="#ffc04d" opacity=".18"><animateMotion dur="12s" repeatCount="indefinite" rotate="auto"><mpath href="#growthPath"/></animateMotion></circle>
+ <circle r="5.5" fill="#fff6d9" stroke="#ffbf50" stroke-width="2"><animateMotion dur="12s" repeatCount="indefinite" rotate="auto"><mpath href="#growthPath"/></animateMotion></circle>
+</g>
+<path d="M836 98l25-28" stroke="#f1d69b" stroke-width="1.2" opacity=".7"/>
+<text x="837" y="59" fill="#f1d69b" font-family="Inter,Arial,sans-serif" font-size="10" letter-spacing="2">AND BEYOND</text>
+<text x="50" y="520" fill="#c2cbd0" opacity=".55" font-family="Inter,Arial,sans-serif" font-size="9" letter-spacing="2">GROWTH IS A CONTINUOUS JOURNEY</text>
 </svg><div class="visual-note">Progress is built one step at a time</div>
 </div>
 <div class="portrait-space" aria-label="Portrait area reserved for a future photo"><span>Portrait · coming soon</span></div>
