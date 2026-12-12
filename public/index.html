@@ -48,6 +48,36 @@
 .editorial-side{display:none}.editorial-bottom{left:20px;right:20px;bottom:16px;font-size:7px}.editorial-bottom span:first-child{display:none}
 }
 @media(prefers-reduced-motion:reduce){.editorial-portrait img{animation:none}}
+
+/* Hero composition refinement: stronger central portrait, editorial side card */
+.editorial-hero{height:938px;max-height:none;background:#d6d6d4}
+.editorial-portrait{left:24%;top:48px;width:53%;height:820px;z-index:1}
+.editorial-portrait img{object-position:center 18%;object-fit:cover;mix-blend-mode:multiply;opacity:1;filter:grayscale(1) contrast(1.08)}
+.portrait-shade{background:linear-gradient(0deg,#d6d6d4 0%,rgba(214,214,212,.08) 27%,transparent 48%),linear-gradient(90deg,#d6d6d4 0%,rgba(214,214,212,0) 17%,rgba(214,214,212,0) 83%,#d6d6d4 100%)}
+.editorial-title{top:220px;max-width:54%;font-size:clamp(70px,8.8vw,122px);line-height:.8}
+.editorial-title .title-second{font-size:.88em}
+.editorial-plate{top:53%;left:51%;width:340px;height:68px;background:rgba(12,12,12,.9);box-shadow:0 16px 45px rgba(0,0,0,.2)}
+.editorial-about{top:475px;width:265px}
+.editorial-proof{bottom:60px;gap:18px;padding:16px 18px;background:rgba(190,190,188,.94);box-shadow:0 8px 25px rgba(0,0,0,.06)}
+.proof-mini{min-width:92px}.proof-mini strong{font-size:27px}
+.editorial-side{top:210px;width:225px}
+.side-pill{background:rgba(255,255,255,.72);font-size:9px}
+.side-note{margin-top:110px}
+.side-work{margin-top:34px;padding-top:12px}
+.side-work strong{font-size:17px;margin:9px 0 13px}
+.side-work:after{content:"";display:block;width:100%;height:118px;margin-top:13px;background:linear-gradient(145deg,rgba(0,0,0,.15),transparent 35%),repeating-linear-gradient(135deg,#222 0 2px,#bdbdbb 2px 7px,#777 7px 11px,#e8e8e6 11px 15px);background-size:cover;filter:grayscale(1);border:1px solid rgba(0,0,0,.18);transition:transform .5s var(--ease)}
+.side-work:hover:after{transform:scale(.98)}
+.editorial-bottom{bottom:18px}
+@media(max-width:760px){
+ .editorial-hero{min-height:1110px;height:auto}
+ .editorial-title{top:118px;max-width:100%;font-size:clamp(58px,14vw,80px)}
+ .editorial-portrait{left:0;top:260px;width:100%;height:510px}
+ .portrait-shade{background:linear-gradient(0deg,#d6d6d4 0%,transparent 24%),linear-gradient(90deg,#d6d6d4 0%,transparent 12%,transparent 88%,#d6d6d4 100%)}
+ .editorial-plate{top:535px;left:50%;width:270px;height:56px}
+ .editorial-about{top:770px}
+ .editorial-proof{bottom:55px;gap:7px;padding:12px 10px}
+ .proof-mini{min-width:0}.proof-mini strong{font-size:21px}
+}
 </style>
 </head>
 <body>
