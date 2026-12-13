@@ -191,6 +191,24 @@
  .editorial-journey strong i{font-size:.46em}
  .editorial-journey small{font-size:9px;letter-spacing:.12em;margin-top:20px}
 }
+
+/* Staggered growth-number entrance */
+.editorial-journey>span{animation:journeyLabelIn .7s cubic-bezier(.2,.75,.25,1) .12s both}
+.editorial-journey strong b,.editorial-journey strong i{opacity:0;animation:journeyNumberIn .85s cubic-bezier(.16,1,.3,1) both}
+.editorial-journey strong b:nth-of-type(1){animation-delay:.28s}
+.editorial-journey strong i:nth-of-type(1){animation-delay:.48s}
+.editorial-journey strong b:nth-of-type(2){animation-delay:.64s}
+.editorial-journey strong i:nth-of-type(2){animation-delay:.82s}
+.editorial-journey strong b:nth-of-type(3){animation-delay:1s}
+.editorial-journey strong .scale-number:before{transform:skewX(-9deg) scaleX(0);transform-origin:left center;animation:journeyHighlightIn .65s cubic-bezier(.2,.8,.2,1) 1.16s forwards}
+.editorial-journey small{animation:journeyLabelIn .7s cubic-bezier(.2,.75,.25,1) 1.22s both}
+@keyframes journeyNumberIn{0%{opacity:0;transform:translateY(42px) scale(.92);filter:blur(7px)}65%{opacity:1}100%{opacity:1;transform:translateY(0) scale(1);filter:blur(0)}}
+@keyframes journeyHighlightIn{to{transform:skewX(-9deg) scaleX(1)}}
+@keyframes journeyLabelIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){
+ .editorial-journey>span,.editorial-journey strong b,.editorial-journey strong i,.editorial-journey small{animation:none;opacity:1;transform:none;filter:none}
+ .editorial-journey strong .scale-number:before{animation:none;transform:skewX(-9deg) scaleX(1)}
+}
 </style>
 </head>
 <body>
