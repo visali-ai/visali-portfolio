@@ -214,6 +214,29 @@
 .editorial-hero{background-color:#E9E7E1!important}
 .editorial-portrait{background-color:#DADAD7}
 .portrait-shade{background:linear-gradient(0deg,#E9E7E1 0%,rgba(233,231,225,.12) 22%,transparent 43%),linear-gradient(90deg,#E9E7E1 0%,transparent 20%,transparent 100%)}
+
+/* Warm Stone concept A: oversized curved form behind the portrait */
+.editorial-hero::before{
+  content:"";
+  position:absolute;
+  z-index:0;
+  width:min(72vw,980px);
+  height:min(72vw,980px);
+  min-width:680px;
+  min-height:680px;
+  right:-7.5%;
+  top:-8%;
+  border-radius:50%;
+  background:linear-gradient(145deg,#ded9d1 0%,#eeeae3 72%);
+  pointer-events:none;
+}
+.editorial-portrait{z-index:1}
+@media(max-width:760px){
+ .editorial-hero::before{
+   width:590px;height:590px;min-width:0;min-height:0;
+   right:-190px;top:235px;
+ }
+}
 </style>
 </head>
 <body>
