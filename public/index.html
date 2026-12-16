@@ -310,6 +310,22 @@
  .proof-editorial .proof-caption{font-size:13px}
  .proof-editorial .proof-rule{left:24px;height:58px}
 }
+
+/* Refined metric cards: restore generous inset and prevent numeral clipping */
+.proof.proof-editorial{width:100%;box-sizing:border-box;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;overflow:visible}
+.proof.proof-editorial>div{box-sizing:border-box;min-width:0;padding:28px 32px 28px!important;align-items:flex-start;justify-content:space-between}
+.proof.proof-editorial strong,.proof.proof-editorial .proof-caption,.proof.proof-editorial .proof-index{display:block;max-width:100%;width:100%;box-sizing:border-box}
+.proof.proof-editorial strong{font-size:clamp(54px,5.7vw,78px);letter-spacing:-.065em;line-height:1;overflow:visible}
+.proof.proof-editorial strong span{display:inline;color:#b18a12}
+.proof.proof-editorial .proof-caption{font-size:14px;line-height:1.5;white-space:normal}
+.proof.proof-editorial .proof-rule{left:32px!important;height:42px;width:4px}
+.market-build{display:none!important}
+@media(max-width:760px){
+ .proof.proof-editorial{grid-template-columns:1fr;gap:14px}
+ .proof.proof-editorial>div{padding:22px 24px 22px!important}
+ .proof.proof-editorial strong{font-size:68px}
+ .proof.proof-editorial .proof-rule{left:24px!important}
+}
 </style>
 </head>
 <body>
@@ -330,7 +346,7 @@
   
   <div class="editorial-bottom"><span>GROWTH IS A PROCESS. RESULTS ARE THE PROOF.</span><span>SCROLL TO EXPLORE &nbsp; ↓</span><span>BASED IN INDIA · WORKING GLOBALLY</span></div>
 </section>
-<section class="below" id="proof"><div class="below-inner"><div class="outcomes-heading"><div><div class="eyebrow">THE OUTCOMES / PROVEN IN PRACTICE</div><h2>Growth should leave a measurable mark.</h2></div><p>Commercial outcomes built through focused marketing, sales execution and B2B growth.</p></div><div class="proof proof-editorial"><div class="proof-revenue"><span class="proof-index">01 / REVENUE</span><strong>₹7M<span>+</span></strong><span class="proof-caption">INR revenue generated across roles</span><i class="proof-rule"></i></div><div class="proof-partners"><span class="proof-index">02 / PARTNERSHIPS</span><strong>100<span>+</span></strong><span class="proof-caption">B2B partners onboarded</span><i class="proof-rule"></i></div><div class="proof-leads"><span class="proof-index">03 / DEMAND</span><strong>3,500<span>+</span></strong><span class="proof-caption">Leads generated across campaigns</span><i class="proof-rule"></i></div></div><div class="market-build"><div class="market-build-label">THE NEXT CHAPTER <span>IN PROGRESS</span></div><div class="market-build-main"><div><div class="eyebrow">Building from zero</div><h3>US <i>&amp;</i> Canada.</h3></div><p>Taking a 0 → 1 growth approach into new markets — developing market understanding, go-to-market strategy and the foundations for customer and partner acquisition.</p></div><div class="market-build-foot"><span>MARKET RESEARCH</span><span>GO-TO-MARKET</span><span>EARLY CUSTOMER &amp; PARTNER GROWTH</span></div></div><div class="below-grid"><div><div class="eyebrow">How I work</div><h3>Strategy before channels.</h3><p>Understand the market, customer, offer and revenue goal before choosing tactics. Build around qualified demand, conversion and commercial outcomes.</p></div><div><div class="eyebrow">What I bring</div><h3>Marketing connected to sales.</h3><p>Performance marketing, B2B demand generation, lead generation, CRM and revenue strategy — brought together as one focused growth system.</p></div></div></div></section>
+<section class="below" id="proof"><div class="below-inner"><div class="outcomes-heading"><div><div class="eyebrow">THE OUTCOMES / PROVEN IN PRACTICE</div><h2>Growth should leave a measurable mark.</h2></div><p>Commercial outcomes built through focused marketing, sales execution and B2B growth.</p></div><div class="proof proof-editorial"><div class="proof-revenue"><span class="proof-index">01 / REVENUE</span><strong>₹7M<span>+</span></strong><span class="proof-caption">INR revenue generated across roles</span><i class="proof-rule"></i></div><div class="proof-partners"><span class="proof-index">02 / PARTNERSHIPS</span><strong>100<span>+</span></strong><span class="proof-caption">B2B partners onboarded</span><i class="proof-rule"></i></div><div class="proof-leads"><span class="proof-index">03 / DEMAND</span><strong>3,500<span>+</span></strong><span class="proof-caption">Leads generated across campaigns</span><i class="proof-rule"></i></div></div><div class="below-grid"><div><div class="eyebrow">How I work</div><h3>Strategy before channels.</h3><p>Understand the market, customer, offer and revenue goal before choosing tactics. Build around qualified demand, conversion and commercial outcomes.</p></div><div><div class="eyebrow">What I bring</div><h3>Marketing connected to sales.</h3><p>Performance marketing, B2B demand generation, lead generation, CRM and revenue strategy — brought together as one focused growth system.</p></div></div></div></section>
 <section class="contact-band" id="contact"><div><div class="eyebrow">Start a conversation</div><h2>Have a meaningful growth challenge?</h2></div><a href="mailto:hello@visalinavaraj.com">LET'S CONNECT ↗</a></section>
 </main><footer><span>© 2026 Visali Navaraj</span><span>Built with clarity & intention.</span></footer>
 <script type="module">
