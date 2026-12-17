@@ -404,24 +404,35 @@
 @media(prefers-reduced-motion:reduce){.proof-editorial .count-up{font-variant-numeric:tabular-nums}}
 
 /* Certifications — restrained editorial directory */
-.certifications{background:#e9e4d9;color:#191916;padding:112px clamp(22px,8vw,120px) 120px;position:relative;overflow:hidden}
-.certifications:before{content:"";position:absolute;width:620px;height:620px;right:-260px;top:-330px;border:1px solid rgba(160,126,28,.18);border-radius:50%;box-shadow:0 0 0 55px rgba(160,126,28,.035),0 0 0 110px rgba(160,126,28,.025);pointer-events:none}
-.certifications-inner{max-width:1240px;margin:auto;position:relative}
-.certifications-heading{max-width:780px;margin-bottom:52px}
-.certifications-heading .eyebrow{display:flex;align-items:center;gap:14px;font-size:10px;font-weight:700;letter-spacing:.17em;color:#8b6b09}
-.certifications-heading .eyebrow span{width:38px;height:4px;background:#edc43d;border-radius:4px}
-.certifications-heading h2{font:600 clamp(42px,5.4vw,70px)/.98 'Space Grotesk';letter-spacing:-.075em;margin:22px 0}
-.certifications-heading h2 em{font-style:normal;color:#a17b00}
-.certifications-heading>p{font-size:14px;line-height:1.7;color:#666157;max-width:470px}
-.certification-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:42px;border-top:1px solid #cfc8b9}
-.certification-item{min-height:116px;display:grid;grid-template-columns:34px 1fr 22px;align-items:center;gap:16px;border-bottom:1px solid #cfc8b9;padding:20px 4px;transition:padding .3s ease,background .3s ease}
-.certification-item:hover{padding-left:14px;background:rgba(255,252,245,.38)}
-.certification-number{font:600 10px 'Space Grotesk';letter-spacing:.08em;color:#a17b00}
-.certification-item h3{font:600 17px/1.25 'Space Grotesk';letter-spacing:-.035em;margin:0 0 7px;color:#191916}
-.certification-item p{font-size:12px;margin:0;color:#716c62}
-.certification-mark{font-size:18px;color:#a17b00;opacity:.75;transition:transform .3s}
-.certification-item:hover .certification-mark{transform:translate(3px,-3px)}
-@media(max-width:760px){.certifications{padding:76px 22px 82px}.certifications-heading{margin-bottom:34px}.certifications-heading h2{font-size:46px}.certification-list{grid-template-columns:1fr;column-gap:0}.certification-item{min-height:98px;padding:17px 2px}.certification-item h3{font-size:15px}}
+.certifications{background:#f6efe4;color:#171713;padding:92px 0 88px;position:relative;overflow:hidden}
+.certifications:before{content:"";position:absolute;width:560px;height:560px;right:-230px;top:-350px;border:1px solid rgba(190,145,30,.14);border-radius:50%;box-shadow:0 0 0 48px rgba(190,145,30,.035),0 0 0 96px rgba(190,145,30,.025);pointer-events:none}
+.certifications-inner{position:relative}
+.certifications-heading{max-width:1400px;margin:0 auto 54px;padding:0 clamp(22px,6.5vw,100px);display:grid;grid-template-columns:minmax(0,1.6fr) minmax(240px,.7fr);align-items:end;gap:48px}
+.certifications-heading .eyebrow{display:flex;align-items:center;gap:14px;font-size:11px;font-weight:700;letter-spacing:.17em;color:#916b08;grid-column:1/-1;margin-bottom:-24px}
+.certifications-heading .eyebrow span{width:38px;height:4px;background:#efc43f;border-radius:4px}
+.certifications-heading h2{font:600 clamp(42px,5.2vw,72px)/.98 'Space Grotesk';letter-spacing:-.075em;margin:0;max-width:900px}
+.certifications-heading h2 em{font-style:normal;background:#f4cd49;box-decoration-break:clone;-webkit-box-decoration-break:clone;padding:0 .08em}
+.certifications-heading>p{font-size:15px;line-height:1.7;color:#69645b;max-width:360px;border-left:1px solid #b7aa91;padding-left:28px;margin:0 0 5px}
+.certification-marquee{overflow:hidden;position:relative;padding:4px 0 30px}
+.certification-marquee:before,.certification-marquee:after{content:"";position:absolute;z-index:2;top:0;bottom:0;width:clamp(28px,5vw,76px);pointer-events:none}
+.certification-marquee:before{left:0;background:linear-gradient(90deg,#f6efe4,transparent)}
+.certification-marquee:after{right:0;background:linear-gradient(270deg,#f6efe4,transparent)}
+.certification-track{display:flex;width:max-content;gap:20px;animation:certificationDrift 48s linear infinite;will-change:transform}
+.certification-marquee:hover .certification-track{animation-play-state:paused}
+.certification-item{width:318px;min-height:260px;flex:0 0 318px;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;padding:26px 25px 24px;border:1px solid #e6d7bc;border-radius:23px;background:linear-gradient(145deg,rgba(255,255,255,.92),rgba(255,249,237,.88));box-shadow:0 12px 24px rgba(83,62,24,.09);transition:transform .35s var(--ease),border-color .35s,box-shadow .35s}
+.certification-item:after{content:"";position:absolute;right:-1px;bottom:-1px;width:92px;height:56px;background:#f2c63e;clip-path:ellipse(75% 70% at 100% 100%);opacity:.92;transition:width .35s,height .35s}
+.certification-item:hover{transform:translateY(-7px);border-color:#e8b92d;box-shadow:0 18px 32px rgba(83,62,24,.14)}
+.certification-top{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.certification-issuer{display:flex;align-items:center;gap:12px;min-width:0}
+.certification-logo{width:42px;height:42px;border-radius:13px;background:#fff4d8;color:#9a7100;display:grid;place-items:center;font:700 15px 'Space Grotesk';letter-spacing:-.06em;border:1px solid #f0dfb8}
+.certification-issuer span:last-child{font:600 12px/1.2 'Space Grotesk';color:#33312b;max-width:150px}
+.certification-medal{width:36px;height:36px;display:grid;place-items:center;border-radius:50%;background:#fff0c4;color:#c18b00;font-size:18px;flex:0 0 auto}
+.certification-item h3{position:relative;z-index:1;font:600 23px/1.12 'Space Grotesk';letter-spacing:-.055em;margin:28px 0 0;max-width:260px;color:#171713}
+.certification-item p{position:relative;z-index:1;font-size:12px;color:#716b60;margin:14px 0 0}
+.certification-item .certification-accent{width:68px;height:5px;border-radius:4px;background:#efc43f;margin-top:18px;position:relative;z-index:1}
+@keyframes certificationDrift{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(max-width:760px){.certifications{padding:76px 0 70px}.certifications-heading{display:block;padding:0 22px;margin-bottom:34px}.certifications-heading .eyebrow{margin:0 0 22px}.certifications-heading h2{font-size:44px}.certifications-heading>p{font-size:13px;margin-top:20px;padding-left:16px}.certification-track{gap:14px;animation-duration:42s}.certification-item{width:278px;flex-basis:278px;min-height:235px;padding:21px}.certification-item h3{font-size:21px}}
+@media(prefers-reduced-motion:reduce){.certification-track{animation:none;transform:none}.certification-marquee{overflow-x:auto}.certification-marquee:before,.certification-marquee:after{display:none}}
 </style>
 </head>
 <body>
@@ -475,17 +486,25 @@
 <section class="certifications" id="certifications">
   <div class="certifications-inner">
     <div class="certifications-heading">
-      <div class="eyebrow"><span></span> CONTINUOUS LEARNING / PROFESSIONAL DEVELOPMENT</div>
-      <h2>Knowledge that<br><em>moves work forward.</em></h2>
-      <p>A foundation across digital marketing, analytics, measurement and AI-assisted strategy.</p>
+      <div class="eyebrow"><span></span> CERTIFICATIONS</div>
+      <h2>Credentials that strengthen my<br><em>growth &amp; marketing execution.</em></h2>
+      <p>Professional learning across digital marketing, analytics, measurement and AI-assisted strategy.</p>
     </div>
-    <div class="certification-list">
-      <article class="certification-item"><span class="certification-number">01</span><div><h3>Fundamentals of Digital Marketing</h3><p>Google Digital Garage</p></div><span class="certification-mark">↗</span></article>
-      <article class="certification-item"><span class="certification-number">02</span><div><h3>Digital Marketing Strategy with ChatGPT</h3><p>Senator We Run Ads</p></div><span class="certification-mark">↗</span></article>
-      <article class="certification-item"><span class="certification-number">03</span><div><h3>Google Analytics for Beginners</h3><p>Google Analytics Academy</p></div><span class="certification-mark">↗</span></article>
-      <article class="certification-item"><span class="certification-number">04</span><div><h3>Advanced Google Analytics</h3><p>Google Analytics Academy</p></div><span class="certification-mark">↗</span></article>
-      <article class="certification-item"><span class="certification-number">05</span><div><h3>Introduction to Data Studio</h3><p>Google Analytics Academy</p></div><span class="certification-mark">↗</span></article>
-      <article class="certification-item"><span class="certification-number">06</span><div><h3>Google Tag Manager</h3><p>Google Analytics Academy</p></div><span class="certification-mark">↗</span></article>
+    <div class="certification-marquee" aria-label="Certifications, continuously scrolling">
+      <div class="certification-track">
+        <article class="certification-item"><div class="certification-top"><div class="certification-issuer"><span class="certification-logo">G</span><span>Google Digital Garage</span></div><span class="certification-medal" aria-hidden="true">✧</span></div><div><h3>Fundamentals of Digital Marketing</h3><span class="certification-accent"></span><p>Google Digital Garage</p></div></article>
+      <article class="certification-item"><div class="certification-top"><div class="certification-issuer"><span class="certification-logo">S</span><span>Senator We Run Ads</span></div><span class="certification-medal" aria-hidden="true">✧</span></div><div><h3>Digital Marketing Strategy with ChatGPT</h3><span class="certification-accent"></span><p>Senator We Run Ads</p></div></article>
+      <article class="certification-item"><div class="certification-top"><div class="certification-issuer"><span class="certification-logo">GA</span><span>Google Analytics Academy</span></div><span class="certification-medal" aria-hidden="true">✧</span></div><div><h3>Google Analytics for Beginners</h3><span class="certification-accent"></span><p>Google Analytics Academy</p></div></article>
+      <article class="certification-item"><div class="certification-top"><div class="certification-issuer"><span class="certification-logo">GA</span><span>Google Analytics Academy</span></div><span class="certification-medal" aria-hidden="true">✧</span></div><div><h3>Advanced Google Analytics</h3><span class="certification-accent"></span><p>Google Analytics Academy</p></div></article>
+      <article class="certification-item"><div class="certification-top"><div class="certification-issuer"><span class="certification-logo">DS</span><span>Google Data Studio</span></div><span class="certification-medal" aria-hidden="true">✧</span></div><div><h3>Introduction to Data Studio</h3><span class="certification-accent"></span><p>Google Analytics Academy</p></div></article>
+      <article class="certification-item"><div class="certification-top"><div class="certification-issuer"><span class="certification-logo">GTM</span><span>Google Tag Manager</span></div><span class="certification-medal" aria-hidden="true">✧</span></div><div><h3>Google Tag Manager</h3><span class="certification-accent"></span><p>Google Analytics Academy</p></div></article>
+        <article class="certification-item" aria-hidden="true"><div class="certification-top"><div class="certification-issuer"><span class="certification-logo">G</span><span>Google Digital Garage</span></div><span class="certification-medal" aria-hidden="true">✧</span></div><div><h3>Fundamentals of Digital Marketing</h3><span class="certification-accent"></span><p>Google Digital Garage</p></div></article>
+      <article class="certification-item" aria-hidden="true"><div class="certification-top"><div class="certification-issuer"><span class="certification-logo">S</span><span>Senator We Run Ads</span></div><span class="certification-medal" aria-hidden="true">✧</span></div><div><h3>Digital Marketing Strategy with ChatGPT</h3><span class="certification-accent"></span><p>Senator We Run Ads</p></div></article>
+      <article class="certification-item" aria-hidden="true"><div class="certification-top"><div class="certification-issuer"><span class="certification-logo">GA</span><span>Google Analytics Academy</span></div><span class="certification-medal" aria-hidden="true">✧</span></div><div><h3>Google Analytics for Beginners</h3><span class="certification-accent"></span><p>Google Analytics Academy</p></div></article>
+      <article class="certification-item" aria-hidden="true"><div class="certification-top"><div class="certification-issuer"><span class="certification-logo">GA</span><span>Google Analytics Academy</span></div><span class="certification-medal" aria-hidden="true">✧</span></div><div><h3>Advanced Google Analytics</h3><span class="certification-accent"></span><p>Google Analytics Academy</p></div></article>
+      <article class="certification-item" aria-hidden="true"><div class="certification-top"><div class="certification-issuer"><span class="certification-logo">DS</span><span>Google Data Studio</span></div><span class="certification-medal" aria-hidden="true">✧</span></div><div><h3>Introduction to Data Studio</h3><span class="certification-accent"></span><p>Google Analytics Academy</p></div></article>
+      <article class="certification-item" aria-hidden="true"><div class="certification-top"><div class="certification-issuer"><span class="certification-logo">GTM</span><span>Google Tag Manager</span></div><span class="certification-medal" aria-hidden="true">✧</span></div><div><h3>Google Tag Manager</h3><span class="certification-accent"></span><p>Google Analytics Academy</p></div></article>
+      </div>
     </div>
   </div>
 </section>
