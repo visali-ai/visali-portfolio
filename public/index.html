@@ -361,6 +361,12 @@
 @media(max-width:900px){.expansion-inner{grid-template-columns:1fr;gap:24px}.expansion-copy h2{margin:24px 0 18px}.expansion-copy p{max-width:620px}.market-visual{min-height:360px}.market-card{height:310px}}
 @media(max-width:600px){.expansion{padding:76px 20px 84px}.expansion-copy h2{font-size:clamp(46px,12vw,62px)}.market-visual{grid-template-columns:1fr;gap:16px;min-height:unset;padding:8px 0 42px}.market-card{height:230px;transform:skew(-4deg);margin:0 6px}.market-card:hover{transform:skew(-4deg) translateY(-4px)}.market-skyline{transform:skew(4deg) scale(1.12)}.market-label{transform:skew(4deg);top:24px;left:20px}.market-index{transform:skew(4deg)}.growth-route{height:130px;bottom:0;left:-3%;width:106%}.market-label strong{font-size:20px}}
 @media(prefers-reduced-motion:reduce){.route-line{stroke-dashoffset:0!important}.route-dot{opacity:1!important;animation:none!important}.market-card{transition:none}}
+
+/* Use real destination photography in the international market panels */
+.market-skyline img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 52%;filter:saturate(.82) contrast(1.04);}
+.skyline-us img{object-position:center 48%;}
+.skyline-canada img{object-position:center 54%;}
+.market-card:after{background:linear-gradient(180deg,rgba(248,239,224,.28),rgba(39,34,35,.02) 38%,rgba(20,19,19,.56));}
 </style>
 </head>
 <body>
@@ -392,16 +398,12 @@
     </div>
     <div class="market-visual">
       <article class="market-card market-us">
-        <div class="market-skyline skyline-us" aria-hidden="true">
-          <svg viewBox="0 0 600 330" preserveAspectRatio="xMidYMax slice"><defs><linearGradient id="usSky" x2="0" y2="1"><stop stop-color="#f6d6bb"/><stop offset="1" stop-color="#d6a88e"/></linearGradient></defs><rect width="600" height="330" fill="url(#usSky)"/><circle cx="470" cy="82" r="43" fill="#f8e4bd" opacity=".8"/><path d="M0 250L35 250V175H68V250H88V145H125V250H145V185H177V250H198V112H235V250H258V160H291V250H315V92H352V250H375V175H410V250H435V132H472V250H496V180H530V250H550V150H580V250H600V330H0Z" fill="#756b68" opacity=".8"/><path d="M0 275H600V330H0Z" fill="#4e4b49" opacity=".55"/><path d="M285 250L300 45L315 250M300 45L290 85H310Z" fill="#f1e8d9" opacity=".85"/><path d="M300 45V20M290 85L300 75L310 85" stroke="#6e625c" stroke-width="3" fill="none"/></svg>
-        </div>
+        <div class="market-skyline skyline-us" aria-hidden="true"><img src="https://images.unsplash.com/photo-1496588152823-86ff7695e68f?auto=format&fit=crop&w=1400&q=85" alt="" loading="lazy"></div>
         <div class="market-label"><span class="flag">🇺🇸</span><div><strong>United States</strong><small>MARKET DEVELOPMENT</small></div></div>
         <span class="market-index">01</span>
       </article>
       <article class="market-card market-canada">
-        <div class="market-skyline skyline-canada" aria-hidden="true">
-          <svg viewBox="0 0 600 330" preserveAspectRatio="xMidYMax slice"><defs><linearGradient id="caSky" x2="0" y2="1"><stop stop-color="#e9d1c9"/><stop offset="1" stop-color="#b7a5a0"/></linearGradient></defs><rect width="600" height="330" fill="url(#caSky)"/><circle cx="110" cy="82" r="39" fill="#f7e6ca" opacity=".75"/><path d="M0 255H24V190H55V255H77V145H112V255H135V175H166V255H190V130H224V255H250V165H281V255H305V190H334V255H358V140H394V255H415V174H448V255H470V105H506V255H530V165H558V255H600V330H0Z" fill="#655f62" opacity=".82"/><path d="M0 275H600V330H0Z" fill="#444449" opacity=".5"/><path d="M478 255L492 48L506 255M492 48L484 80H500Z" fill="#f2e8df" opacity=".9"/><path d="M492 48V15M483 80L492 70L501 80" stroke="#5d5555" stroke-width="3" fill="none"/></svg>
-        </div>
+        <div class="market-skyline skyline-canada" aria-hidden="true"><img src="https://images.unsplash.com/photo-1668038026351-2919b087d093?auto=format&fit=crop&w=1400&q=85" alt="" loading="lazy"></div>
         <div class="market-label"><span class="flag">🇨🇦</span><div><strong>Canada</strong><small>MARKET DEVELOPMENT</small></div></div>
         <span class="market-index">02</span>
       </article>
