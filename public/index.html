@@ -386,6 +386,17 @@
 @keyframes marketDrift{from{transform:scale(1)}to{transform:scale(1.075)}}
 @media(max-width:600px){.expansion .market-card{transform:skew(-4deg) translateY(28px) scale(.98)}.expansion.is-visible .market-card{transform:skew(-4deg) translateY(0) scale(1)}}
 @media(prefers-reduced-motion:reduce){.expansion .expansion-eyebrow,.expansion .expansion-copy h2,.expansion .expansion-copy p,.expansion .expansion-status,.expansion .market-card{opacity:1;transform:none;transition:none}.expansion .market-skyline img{transform:none;animation:none!important;transition:none}.expansion .expansion-eyebrow span{transform:none;transition:none}}
+
+/* Continuous ambient loop after the entrance reveal */
+.route-glint{fill:none;stroke:rgba(255,255,255,.95);stroke-width:3.5;stroke-linecap:round;stroke-dasharray:2 34;stroke-dashoffset:0;opacity:0;filter:drop-shadow(0 0 4px rgba(255,255,255,.8))}
+.expansion.is-visible .route-glint{opacity:1;animation:routeGlide 5s linear infinite}
+@keyframes routeGlide{to{stroke-dashoffset:-360}}
+.expansion.is-visible .route-dot{animation:routePop .55s 1.25s cubic-bezier(.2,.8,.2,1) forwards,routeBreathe 2.8s 2s ease-in-out infinite}
+.expansion.is-visible .dot-two{animation-delay:1.65s,2.4s}
+@keyframes routeBreathe{0%,100%{filter:drop-shadow(0 0 0 rgba(239,196,59,0));transform:scale(1)}50%{filter:drop-shadow(0 0 7px rgba(239,196,59,.65));transform:scale(1.28)}}
+.expansion.is-visible .expansion-status i{animation:statusPulse 2s ease-in-out infinite}
+@keyframes statusPulse{0%,100%{box-shadow:0 0 0 5px rgba(213,169,0,.13)}50%{box-shadow:0 0 0 9px rgba(213,169,0,.04)}}
+@media(prefers-reduced-motion:reduce){.expansion.is-visible .route-glint,.expansion.is-visible .route-dot,.expansion.is-visible .expansion-status i{animation:none!important;opacity:1;filter:none;transform:none}}
 </style>
 </head>
 <body>
@@ -429,6 +440,7 @@
       <svg class="growth-route" viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true">
         <path class="route-shadow" d="M8 270 C220 205 370 220 520 170 S820 110 990 52"/>
         <path class="route-line" d="M8 270 C220 205 370 220 520 170 S820 110 990 52"/>
+        <path class="route-glint" d="M8 270 C220 205 370 220 520 170 S820 110 990 52"/>
         <circle class="route-dot dot-one" cx="410" cy="194" r="10"/><circle class="route-dot dot-two" cx="790" cy="112" r="10"/>
       </svg>
     </div>
