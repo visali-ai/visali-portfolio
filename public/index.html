@@ -367,6 +367,25 @@
 .skyline-us img{object-position:center 48%;}
 .skyline-canada img{object-position:center 54%;}
 .market-card:after{background:linear-gradient(180deg,rgba(248,239,224,.28),rgba(39,34,35,.02) 38%,rgba(20,19,19,.56));}
+
+/* International section motion: reveal, stagger and cinematic image drift */
+.expansion .expansion-eyebrow,.expansion .expansion-copy h2,.expansion .expansion-copy p,.expansion .expansion-status{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.75,.25,1)}
+.expansion .expansion-copy h2{transition-delay:.12s}
+.expansion .expansion-copy p{transition-delay:.22s}
+.expansion .expansion-status{transition-delay:.32s}
+.expansion .market-card{opacity:0;transform:skew(-7deg) translateY(34px) scale(.975);transition:opacity .9s ease,transform .95s cubic-bezier(.2,.75,.25,1),box-shadow .5s}
+.expansion .market-canada{transition-delay:.18s}
+.expansion.is-visible .expansion-eyebrow,.expansion.is-visible .expansion-copy h2,.expansion.is-visible .expansion-copy p,.expansion.is-visible .expansion-status{opacity:1;transform:translateY(0)}
+.expansion.is-visible .market-card{opacity:1;transform:skew(-7deg) translateY(0) scale(1)}
+.expansion .market-skyline img{transform:scale(1.08);transition:transform 1.8s cubic-bezier(.2,.7,.2,1),filter 1.2s ease}
+.expansion.is-visible .market-skyline img{transform:scale(1);filter:saturate(.9) contrast(1.04)}
+.expansion.is-visible .market-us .market-skyline img{animation:marketDrift 18s 1.8s ease-in-out infinite alternate}
+.expansion.is-visible .market-canada .market-skyline img{animation:marketDrift 20s 2s ease-in-out infinite alternate-reverse}
+.expansion .expansion-eyebrow span{transform:scaleX(.2);transform-origin:left;transition:transform .7s .1s ease}
+.expansion.is-visible .expansion-eyebrow span{transform:scaleX(1)}
+@keyframes marketDrift{from{transform:scale(1)}to{transform:scale(1.075)}}
+@media(max-width:600px){.expansion .market-card{transform:skew(-4deg) translateY(28px) scale(.98)}.expansion.is-visible .market-card{transform:skew(-4deg) translateY(0) scale(1)}}
+@media(prefers-reduced-motion:reduce){.expansion .expansion-eyebrow,.expansion .expansion-copy h2,.expansion .expansion-copy p,.expansion .expansion-status,.expansion .market-card{opacity:1;transform:none;transition:none}.expansion .market-skyline img{transform:none;animation:none!important;transition:none}.expansion .expansion-eyebrow span{transform:none;transition:none}}
 </style>
 </head>
 <body>
