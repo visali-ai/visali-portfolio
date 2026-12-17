@@ -397,6 +397,11 @@
 .expansion.is-visible .expansion-status i{animation:statusPulse 2s ease-in-out infinite}
 @keyframes statusPulse{0%,100%{box-shadow:0 0 0 5px rgba(213,169,0,.13)}50%{box-shadow:0 0 0 9px rgba(213,169,0,.04)}}
 @media(prefers-reduced-motion:reduce){.expansion.is-visible .route-glint,.expansion.is-visible .route-dot,.expansion.is-visible .expansion-status i{animation:none!important;opacity:1;filter:none;transform:none}}
+
+/* Count-up animation for the three proof metrics */
+.proof-editorial .count-up{font-variant-numeric:tabular-nums}
+.proof-editorial .count-up .count-value{display:inline-block;min-width:.7em}
+@media(prefers-reduced-motion:reduce){.proof-editorial .count-up{font-variant-numeric:tabular-nums}}
 </style>
 </head>
 <body>
@@ -417,7 +422,7 @@
   
   <div class="editorial-bottom"><span>GROWTH IS A PROCESS. RESULTS ARE THE PROOF.</span><span>SCROLL TO EXPLORE &nbsp; ↓</span><span>BASED IN INDIA · WORKING GLOBALLY</span></div>
 </section>
-<section class="below" id="proof"><div class="below-inner"><div class="outcomes-heading"><div><div class="eyebrow">THE OUTCOMES / PROVEN IN PRACTICE</div><h2>Growth should leave a measurable mark.</h2></div><p>Commercial outcomes built through focused marketing, sales execution and B2B growth.</p></div><div class="proof proof-editorial"><div class="proof-leads"><span class="proof-index">01 / LEADS</span><strong>3,500+</strong><span class="proof-caption">Leads generated</span><i class="proof-rule"></i></div><div class="proof-partners"><span class="proof-index">02 / B2B PARTNERS</span><strong>100+</strong><span class="proof-caption">Partners onboarded</span><i class="proof-rule"></i></div><div class="proof-revenue"><span class="proof-index">03 / REVENUE</span><strong>₹7M+</strong><span class="proof-caption">INR revenue generated across roles</span><i class="proof-rule"></i></div></div></div></section>
+<section class="below" id="proof"><div class="below-inner"><div class="outcomes-heading"><div><div class="eyebrow">THE OUTCOMES / PROVEN IN PRACTICE</div><h2>Growth should leave a measurable mark.</h2></div><p>Commercial outcomes built through focused marketing, sales execution and B2B growth.</p></div><div class="proof proof-editorial"><div class="proof-leads"><span class="proof-index">01 / LEADS</span><strong class="count-up" data-target="3500" data-format="comma" data-suffix="+"><span class="count-value">0</span><span>+</span></strong><span class="proof-caption">Leads generated</span><i class="proof-rule"></i></div><div class="proof-partners"><span class="proof-index">02 / B2B PARTNERS</span><strong class="count-up" data-target="100" data-suffix="+"><span class="count-value">0</span><span>+</span></strong><span class="proof-caption">Partners onboarded</span><i class="proof-rule"></i></div><div class="proof-revenue"><span class="proof-index">03 / REVENUE</span><strong class="count-up" data-target="7" data-prefix="₹" data-suffix="M+"><span>₹</span><span class="count-value">0</span><span>M+</span></strong><span class="proof-caption">INR revenue generated across roles</span><i class="proof-rule"></i></div></div></div></section>
 <section class="expansion" id="international">
   <div class="expansion-inner">
     <div class="expansion-copy">
@@ -486,5 +491,39 @@ document.addEventListener('visibilitychange',()=>{last=performance.now()});
 </script>
 <script>
 (()=>{const section=document.querySelector('.expansion');if(!section)return;const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;if(reduced){section.classList.add('is-visible');return;}const observer=new IntersectionObserver(entries=>{if(entries.some(e=>e.isIntersecting)){section.classList.add('is-visible');observer.disconnect();}},{threshold:.22});observer.observe(section);})();
+</script>
+
+<script>
+(()=> {
+  const metrics=[...document.querySelectorAll('.proof-editorial .count-up')];
+  if(!metrics.length)return;
+  const format=(value,mode)=>mode==='comma'?Math.floor(value).toLocaleString('en-IN'):String(Math.floor(value));
+  const finish=el=>{const value=el.querySelector('.count-value');if(value)value.textContent=format(Number(el.dataset.target),el.dataset.format);};
+  const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(reduced){metrics.forEach(finish);return;}
+  const animate=el=>{
+    if(el.dataset.counted==='true')return;
+    el.dataset.counted='true';
+    const target=Number(el.dataset.target),value=el.querySelector('.count-value');
+    if(!value||!Number.isFinite(target)){finish(el);return;}
+    const duration=1700,start=performance.now();
+    const tick=now=>{
+      const progress=Math.min((now-start)/duration,1);
+      const eased=1-Math.pow(1-progress,4);
+      value.textContent=format(target*eased,el.dataset.format);
+      if(progress<1)requestAnimationFrame(tick);else finish(el);
+    };
+    requestAnimationFrame(tick);
+  };
+  const section=document.querySelector('.proof-editorial');
+  if(!section){metrics.forEach(finish);return;}
+  const observer=new IntersectionObserver(entries=>{
+    if(entries.some(entry=>entry.isIntersecting)){
+      metrics.forEach((el,index)=>setTimeout(()=>animate(el),index*180));
+      observer.disconnect();
+    }
+  },{threshold:.35});
+  observer.observe(section);
+})();
 </script>
 </body></html>
