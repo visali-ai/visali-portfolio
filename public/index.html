@@ -462,6 +462,23 @@
 .toolbox-icon img{transition:transform .35s var(--ease)}
 @media(prefers-reduced-motion:reduce){.toolbox .toolbox-head,.toolbox .toolbox-group,.toolbox-item{opacity:1;transform:none;transition:none}.toolbox-item:hover .toolbox-icon{transform:none}}
 
+/* Continuous toolbox motion: gentle staggered floating while the section is in view */
+@keyframes toolboxContinuousFloat{
+  0%,100%{translate:0 0}
+  50%{translate:0 -5px}
+}
+.toolbox.is-visible .toolbox-item{animation:toolboxContinuousFloat 4.8s ease-in-out infinite}
+.toolbox.is-visible .toolbox-item:nth-child(7n+1){animation-delay:-.2s}
+.toolbox.is-visible .toolbox-item:nth-child(7n+2){animation-delay:-1.05s}
+.toolbox.is-visible .toolbox-item:nth-child(7n+3){animation-delay:-1.9s}
+.toolbox.is-visible .toolbox-item:nth-child(7n+4){animation-delay:-2.75s}
+.toolbox.is-visible .toolbox-item:nth-child(7n+5){animation-delay:-3.6s}
+.toolbox.is-visible .toolbox-item:nth-child(7n+6){animation-delay:-4.25s}
+.toolbox.is-visible .toolbox-item:nth-child(7n){animation-delay:-.8s}
+.toolbox.is-visible .toolbox-item:hover{animation-play-state:paused}
+@media(prefers-reduced-motion:reduce){.toolbox.is-visible .toolbox-item{animation:none;translate:none}}
+
+
 </style>
 </head>
 <body>
