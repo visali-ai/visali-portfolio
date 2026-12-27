@@ -49,6 +49,16 @@ main{max-width:1600px;min-height:calc(100vh - 92px);margin:auto;padding:clamp(64
 footer{background:#0e0e0d;color:#bdb8ac;padding:25px clamp(24px,7.5vw,124px);display:flex;justify-content:space-between;font-size:11px}
 @media(max-width:760px){header{height:auto;min-height:76px;padding:16px 20px;align-items:flex-start;gap:14px;flex-direction:column}nav{gap:17px;flex-wrap:wrap;font-size:11px}main{padding:55px 20px 70px}.experience-heading{display:block;margin-bottom:35px}.experience-heading>p{margin-top:20px}.experience-card{padding:22px 18px}.experience-topline{font-size:8px}.experience-company{gap:13px;flex-wrap:wrap;margin:28px 0 22px}.experience-company-mark{width:50px;height:50px;flex-basis:50px;font-size:19px}.experience-company h2{font-size:24px}.experience-company p{font-size:10px}.experience-direct{width:100%;margin:5px 0 0;text-align:left;padding-left:63px}.experience-lead{grid-template-columns:1fr;gap:13px;padding:25px 0}.experience-details>div{grid-template-columns:1fr;gap:13px}.experience-lead p{font-size:13px}.experience-achievement{grid-template-columns:1fr;gap:17px}.experience-achievement p{font-size:12px}.experience-results{gap:12px}.experience-results>div{padding:0 10px}.experience-results>div:first-child{padding-left:0}.experience-results strong{font-size:26px}.experience-results span{font-size:9px}footer{padding:22px 20px;gap:12px;flex-wrap:wrap}}
 @media(prefers-reduced-motion:no-preference){.experience-card{animation:experienceEnter .8s cubic-bezier(.22,1,.36,1) both}@keyframes experienceEnter{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}}
+
+/* Detailed work narrative: use the full card width for the complete story */
+.experience-detail-heading{display:grid;grid-template-columns:180px minmax(0,1fr);gap:28px;align-items:start;margin-bottom:34px}
+.experience-detail-heading p{max-width:820px;margin:0;color:#514e45;font-size:14px;line-height:1.85}
+.experience-detail-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:46px;row-gap:0}
+.experience-detail-block{padding:27px 0 30px;border-top:1px solid #e6e1d6}
+.experience-detail-number{font-size:9px;font-weight:800;letter-spacing:.14em;color:#967000}
+.experience-detail-block h3{font:700 clamp(19px,2vw,24px)/1.2 'Space Grotesk';letter-spacing:-.045em;margin:13px 0 12px;color:#201f1a}
+.experience-detail-block p{font-size:13px;line-height:1.85;color:#5b584f;margin:0}
+@media(max-width:760px){.experience-detail-heading{grid-template-columns:1fr;gap:13px;margin-bottom:20px}.experience-detail-heading p{font-size:13px}.experience-detail-grid{grid-template-columns:1fr}.experience-detail-block{padding:23px 0}.experience-detail-block p{font-size:12px}}
 </style></head><body>
 <header><a class="brand" href="index.html">VISALI<span>.</span></a><nav><a href="index.html">Home</a><a href="index.html#proof">About</a><a class="active" href="work-experience.html">Work</a><a href="ai-projects.html">AI Projects</a><a href="index.html#toolbox">Toolbox</a><a href="index.html#certifications">Certifications</a><a href="index.html#contact">Contact</a></nav></header>
 <main>
@@ -80,15 +90,49 @@ footer{background:#0e0e0d;color:#bdb8ac;padding:25px clamp(24px,7.5vw,124px);dis
         <div><strong>₹1.21M+</strong><span>Revenue contributed in 7 months</span></div>
       </div>
       <div class="experience-details">
-        <div><span class="experience-label">WHAT I OWNED</span><ul>
-          <li>Set up the company's digital assets and core marketing infrastructure from the ground up, including social media, content and Zoho CRM.</li>
-          <li>Planned media, allocated campaign budgets, and launched and optimised Google Ads and Amazon Ads to attract relevant prospects and drive conversions.</li>
-          <li>Managed the full B2B sales journey: identified and shortlisted relevant leads, approached prospects, presented product demos, negotiated, followed up and closed clients.</li>
-          <li>Created marketing assets in-house, including blogs, banners and short-form videos, supporting inbound traffic and reducing reliance on external agencies.</li>
-          <li>Worked with clients and sales stakeholders in strategic meetings, aligning marketing activity with business objectives.</li>
-          <li>Represented the brand at DIDAC India Expo, executing on-ground campaigns, engaging prospects and building B2B relationships.</li>
-          <li>Managed growth marketing for sister firm TPA Cowork across Google Ads, Google Business Profile optimisation, social media, content and media planning.</li>
-        </ul></div>
+        <div class="experience-detail-heading"><span class="experience-label">THE WORK IN DETAIL</span><p>My role went well beyond running ads or generating enquiries. I built the digital foundation, created and managed campaigns, worked the leads myself and stayed involved through the sales conversation until a client came on board.</p></div>
+        <div class="experience-detail-grid">
+          <section class="experience-detail-block">
+            <span class="experience-detail-number">01 / BUILDING THE FOUNDATION</span>
+            <h3>Set up the digital presence from zero.</h3>
+            <p>When I took ownership, there was no established digital marketing foundation to work with. I set up the company's digital assets and built the infrastructure needed to start marketing the product: social media presence, campaign foundations, content activity and Zoho CRM. I established the basic systems and channels that the company could use to reach prospects, capture enquiries and manage the sales pipeline.</p>
+          </section>
+          <section class="experience-detail-block">
+            <span class="experience-detail-number">02 / CAMPAIGN & MEDIA PLANNING</span>
+            <h3>Planned, budgeted, launched and optimised campaigns.</h3>
+            <p>I handled campaign planning and execution rather than only working on the creative or ad platform side. This included deciding how campaigns should be structured, allocating the available budget, planning media, launching campaigns and monitoring performance. I ran and optimised Google Ads and Amazon Ads, working to improve the product's market positioning and bring in relevant prospects and high-quality conversions.</p>
+          </section>
+          <section class="experience-detail-block">
+            <span class="experience-detail-number">03 / LEAD GENERATION & QUALIFICATION</span>
+            <h3>Turned campaign response into a relevant prospect list.</h3>
+            <p>I generated more than 2,000 qualified leads. My responsibility did not stop when a lead came in: I reviewed and shortlisted relevant prospects, assessed whether they matched the business opportunity and prioritised the leads worth approaching. This connected the marketing activity directly to the sales pipeline instead of treating every enquiry as an equal opportunity.</p>
+          </section>
+          <section class="experience-detail-block">
+            <span class="experience-detail-number">04 / END-TO-END B2B SALES</span>
+            <h3>Personally managed the journey from first approach to conversion.</h3>
+            <p>I independently handled the sales process for the prospects I generated and qualified. I approached the relevant decision-makers, introduced the product, arranged and conducted product demonstrations, answered questions, handled negotiation discussions, followed up with prospects and worked towards closing the opportunity. I independently onboarded more than 30 B2B clients/partners and contributed over ₹1.21M in revenue within seven months.</p>
+          </section>
+          <section class="experience-detail-block">
+            <span class="experience-detail-number">05 / CONTENT & IN-HOUSE EXECUTION</span>
+            <h3>Produced the marketing assets myself.</h3>
+            <p>I created the marketing materials required to support the company's digital activity, including blogs, banners and short-form videos. Producing these assets in-house reduced the company's dependency on external agencies and gave me direct control over the messaging and materials used to attract and engage potential customers. I also worked on content to support inbound traffic and the company's online presence.</p>
+          </section>
+          <section class="experience-detail-block">
+            <span class="experience-detail-number">06 / CLIENT & LEADERSHIP COLLABORATION</span>
+            <h3>Worked close to the business and its decisions.</h3>
+            <p>I worked directly with the CEO and collaborated with clients and sales stakeholders in strategic meetings. Because I was involved in both marketing and sales, I could bring prospect conversations and market feedback into discussions, align marketing activity with business objectives and contribute to decisions affecting how the product was presented and taken to market.</p>
+          </section>
+          <section class="experience-detail-block">
+            <span class="experience-detail-number">07 / INDUSTRY REPRESENTATION</span>
+            <h3>Represented the company at DIDAC India Expo.</h3>
+            <p>I represented Petals Automation at DIDAC India Expo, took responsibility for on-ground campaign execution, engaged with prospective customers and introduced the company's offering to relevant visitors. The event also gave me the opportunity to develop valuable B2B relationships and build connections with potential partners.</p>
+          </section>
+          <section class="experience-detail-block">
+            <span class="experience-detail-number">08 / SISTER-FIRM GROWTH</span>
+            <h3>Also managed growth marketing for TPA Cowork.</h3>
+            <p>Alongside my work for Petals Automation, I handled growth marketing for its sister firm, TPA Cowork. My work covered Google Ads, Google Business Profile (GMB) optimisation, social media management, content and media planning. The focus was on strengthening its online presence and improving the ability of its digital channels to attract and convert relevant enquiries.</p>
+          </section>
+        </div>
       </div>
     </article>
   </div>
