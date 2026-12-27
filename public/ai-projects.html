@@ -15,28 +15,28 @@
 header{height:92px;background:#0e0e0d;color:#f7f3e9;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(24px,7.5vw,124px)}
 .brand{font:700 22px 'Space Grotesk';letter-spacing:-.07em}.brand span{color:var(--yellow)}
 nav{display:flex;align-items:center;gap:clamp(16px,2.6vw,38px);font-size:13px}nav a{opacity:.82;transition:opacity .2s}nav a:hover,nav a.active{opacity:1;color:var(--yellow)}
-main{max-width:1440px;min-height:calc(100vh - 92px);margin:auto;padding:clamp(100px,14vw,190px) clamp(24px,7.5vw,124px) 90px}
+main{max-width:1600px;min-height:calc(100vh - 92px);margin:auto;padding:clamp(64px,7vw,100px) clamp(24px,5vw,80px) 90px}
 .eyebrow{display:flex;align-items:center;gap:16px;color:#92700d;font-size:12px;font-weight:800;letter-spacing:.19em;text-transform:uppercase}.eyebrow:before{content:"";width:42px;height:4px;background:var(--yellow)}
 h1{font:600 clamp(64px,10vw,132px)/.92 'Space Grotesk';letter-spacing:-.09em;margin:32px 0 0}
 h1 span{color:var(--yellow)}
-.project-list{margin-top:clamp(80px,12vw,150px);border-top:1px solid var(--line)}
-.project-entry{display:grid;grid-template-columns:90px 1fr;gap:24px;padding:34px 0 48px;border-bottom:1px solid var(--line)}
-.project-number{font:600 14px 'Space Grotesk';letter-spacing:.12em;color:#92700d;padding-top:12px}
-.project-content h2{font:600 clamp(30px,4.5vw,54px)/1.08 'Space Grotesk';letter-spacing:-.06em;margin:0 0 22px;max-width:950px}
-.project-summary{font-size:17px;line-height:1.7;color:#5f5b53;max-width:780px;margin:0 0 38px}
-.company-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:0 0 36px}
-.company-card{border:1px solid var(--line);padding:25px 26px 27px;background:rgba(255,255,255,.22)}
-.company-label,.scope-label{font-size:10px;font-weight:800;letter-spacing:.16em;color:#92700d;text-transform:uppercase;margin-bottom:18px}
-.company-card h3{font:600 22px 'Space Grotesk';letter-spacing:-.04em;margin:0 0 18px}
+.hero{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:54px}.hero-copy{max-width:850px}.hero-note{max-width:390px;margin:0 0 10px;color:#5f5b53;font-size:17px;line-height:1.7}.project-list{margin-top:0}
+.project-entry{display:grid;grid-template-columns:150px minmax(0,1fr) minmax(250px,330px);gap:34px;align-items:start;padding:40px;border:1px solid rgba(23,23,19,.16);border-radius:24px;background:rgba(255,255,255,.28);box-shadow:0 18px 50px rgba(52,42,20,.06)}
+.project-number{display:flex;flex-direction:column;gap:8px;align-items:flex-start;border-right:1px solid var(--line);min-height:190px;padding:8px 24px 0 0;font:600 13px 'Space Grotesk';letter-spacing:.14em;color:#92700d}.project-number strong{font:600 clamp(64px,7vw,104px)/.9 'Space Grotesk';letter-spacing:-.08em;color:var(--yellow)}.project-icon{width:112px;height:112px;border-radius:25px;background:#ffedbd;display:grid;place-items:center;margin-top:28px}.project-icon span{display:grid;place-items:center;width:76px;height:76px;border-radius:50%;background:#20b95b;color:white;font-size:45px;font-weight:700;box-shadow:0 5px 14px #0002}
+.project-content h2{font:700 clamp(30px,3.7vw,50px)/1.05 'Space Grotesk';letter-spacing:-.065em;margin:0 0 18px;max-width:780px}
+.project-summary{font-size:16px;line-height:1.65;color:#5f5b53;max-width:760px;margin:0 0 28px}.project-kicker{display:inline-block;background:#ffe7a0;border-radius:30px;padding:8px 14px;margin-bottom:18px;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+.company-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:14px;margin:0 0 24px}
+.company-card{border:1px solid rgba(23,23,19,.12);border-radius:17px;padding:19px;background:rgba(255,250,240,.7)}
+.company-label,.scope-label{font-size:10px;font-weight:800;letter-spacing:.16em;color:#92700d;text-transform:uppercase;margin-bottom:13px}
+.company-card h3{font:600 19px 'Space Grotesk';letter-spacing:-.04em;margin:0 0 14px}
 .brand-tags{display:flex;flex-wrap:wrap;gap:9px}
-.brand-tags span{font-size:12px;color:#39372f;border:1px solid rgba(23,23,19,.2);padding:8px 11px}
-.scope{border-top:1px solid var(--line);padding-top:24px}
+.brand-tags span{font-size:11px;color:#39372f;border:1px solid rgba(23,23,19,.14);border-radius:30px;background:#fff4d5;padding:8px 10px}
+.scope{border-top:1px solid var(--line);padding-top:20px}
 .scope-items{display:flex;flex-wrap:wrap;gap:10px}
-.scope-items span{font-size:13px;background:#e9e2d4;padding:11px 14px}
-.read-more{display:inline-flex;align-items:center;gap:12px;margin-top:30px;padding:14px 0;border:0;border-bottom:1px solid var(--ink);background:transparent;color:var(--ink);font:700 12px 'DM Sans';letter-spacing:.12em;text-transform:uppercase;cursor:pointer}
+.scope-items span{font-size:12px;background:#fff0c6;border:1px solid #f0dfb4;border-radius:12px;padding:10px 12px}
+.read-more{display:inline-flex;align-items:center;justify-content:center;gap:14px;margin-top:24px;padding:15px 23px;border:1px solid var(--yellow);border-radius:30px;background:var(--ink);color:white;font:700 13px 'DM Sans';cursor:pointer;transition:transform .2s,background .2s}.read-more:hover{transform:translateY(-2px);background:#292820}
 .read-more .arrow{font-size:17px;transition:transform .2s}
 .read-more[aria-expanded="true"] .arrow{transform:rotate(180deg)}
-.project-details{margin-top:34px;padding-top:30px;border-top:1px solid var(--line)}
+.deliverables{border-left:1px solid var(--line);padding:12px 0 12px 30px}.deliverables h3{font-size:11px;letter-spacing:.16em;color:#92700d;margin:0 0 22px}.deliverable{display:flex;gap:12px;align-items:flex-start;margin:0 0 20px;font-size:14px;line-height:1.5}.deliverable b{flex:0 0 23px;width:23px;height:23px;border-radius:50%;background:var(--yellow);display:grid;place-items:center;font-size:13px}.project-details{margin-top:34px;padding-top:30px;border-top:1px solid var(--line)}
 .project-details[hidden]{display:none}
 .detail-intro{font-size:16px;line-height:1.8;color:#5f5b53;max-width:850px;margin:0 0 30px}
 .detail-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
@@ -46,7 +46,7 @@ h1 span{color:var(--yellow)}
 .detail-block p{margin:0}
 .detail-block ul{margin:0;padding-left:18px}
 .detail-wide{grid-column:1/-1}
-@media(max-width:700px){.detail-grid{grid-template-columns:1fr}.detail-wide{grid-column:auto}.detail-intro{font-size:15px}}
+@media(max-width:900px){.project-entry{grid-template-columns:105px minmax(0,1fr)}.deliverables{grid-column:2;border-left:0;border-top:1px solid var(--line);padding:22px 0 0}.hero{align-items:flex-start;flex-direction:column}.hero-note{max-width:650px}}@media(max-width:700px){.detail-grid{grid-template-columns:1fr}.detail-wide{grid-column:auto}.detail-intro{font-size:15px}.project-entry{grid-template-columns:1fr;padding:22px;border-radius:18px;gap:22px}.project-number{border-right:0;border-bottom:1px solid var(--line);min-height:0;padding:0 0 16px;flex-direction:row;align-items:center;justify-content:space-between}.project-number strong{font-size:48px}.project-icon{width:76px;height:76px;margin-top:14px}.project-icon span{width:54px;height:54px;font-size:32px}.deliverables{grid-column:1}.company-grid{grid-template-columns:1fr}.hero-note{font-size:15px}h1{font-size:clamp(58px,15vw,90px)}}
 @media(max-width:700px){.project-entry{grid-template-columns:42px 1fr;gap:14px;padding:26px 0 34px}.project-summary{font-size:15px}.company-grid{grid-template-columns:1fr}.company-card{padding:21px}}
 footer{border-top:1px solid var(--line);padding-top:24px;margin-top:100px;display:flex;justify-content:space-between;gap:16px;color:var(--muted);font-size:11px;letter-spacing:.1em;text-transform:uppercase}
 @media(max-width:700px){header{height:76px;padding:0 22px}nav{gap:13px;font-size:11px}nav a:nth-child(1),nav a:nth-child(2){display:none}main{min-height:calc(100vh - 76px);padding-top:100px}footer{flex-direction:column}}
@@ -57,13 +57,16 @@ footer{border-top:1px solid var(--line);padding-top:24px;margin-top:100px;displa
 <body>
 <header><a class="brand" href="index.html">VISALI<span>.</span></a><nav><a href="index.html">Home</a><a href="index.html#proof">About</a><a class="active" href="ai-projects.html">AI Projects</a><a href="index.html#toolbox">Toolbox</a><a href="index.html#contact">Contact</a></nav></header>
 <main>
-<div class="eyebrow">AI Projects</div>
-<h1>What I'm<br>building<span>.</span></h1>
+<section class="hero">
+  <div class="hero-copy"><div class="eyebrow">AI Projects</div><h1>AI Projects<span>.</span></h1></div>
+  <p class="hero-note">Real projects where I’ve applied AI and automation to solve business problems, improve efficiency and support growth.</p>
+</section>
 <div class="project-list" id="projects">
 <article class="project-entry">
-  <span class="project-number">01</span>
+  <div class="project-number"><span>PROJECT</span><strong>01</strong><div class="project-icon"><span>☎</span></div></div>
   <div class="project-content">
-    <h2>WhatsApp API Integration &amp; Automation</h2>
+    <div class="project-kicker">WhatsApp Business API</div>
+    <h2>WhatsApp Business API Integration &amp; Automation</h2>
     <p class="project-summary">End-to-end WhatsApp Business API deployment and automation work delivered across five brands, spanning two company experiences.</p>
     <div class="company-grid">
       <section class="company-card">
@@ -79,9 +82,17 @@ footer{border-top:1px solid var(--line);padding-top:24px;margin-top:100px;displa
     </div>
     <div class="scope">
       <div class="scope-label">Project scope</div>
-      <div class="scope-items"><span>WhatsApp Business API setup &amp; integration</span><span>Green Tick verification</span><span>Broadcast automation</span></div>
+      <div class="scope-items"><span>API setup &amp; integration</span><span>Green Tick verification</span><span>Broadcast automation</span></div>
     </div>
-    <button class="read-more" type="button" aria-expanded="false" aria-controls="whatsapp-details">Read project details <span class="arrow" aria-hidden="true">↓</span></button>
+  </div>
+  <aside class="deliverables">
+    <h3>WHAT I DELIVERED</h3>
+    <div class="deliverable"><b>✓</b><span>WhatsApp Business API<br>setup &amp; integration</span></div>
+    <div class="deliverable"><b>✓</b><span>Green Tick verification</span></div>
+    <div class="deliverable"><b>✓</b><span>Broadcast automation</span></div>
+    <button class="read-more" type="button" aria-expanded="false" aria-controls="whatsapp-details">Read Project Details <span class="arrow" aria-hidden="true">→</span></button>
+  </aside>
+  <div class="project-details" id="whatsapp-details" hidden>
     <div class="project-details" id="whatsapp-details" hidden>
       <p class="detail-intro">This project brought WhatsApp Business API setup and automation into the communication workflows of multiple brands. The work covered the end-to-end deployment process across the listed company experiences, including account and API setup, Green Tick verification, and broadcast automation.</p>
       <div class="detail-grid">
