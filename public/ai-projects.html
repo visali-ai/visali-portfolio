@@ -36,7 +36,7 @@ h1 span{color:var(--yellow)}
 .read-more{display:inline-flex;align-items:center;justify-content:center;gap:14px;margin-top:24px;padding:15px 23px;border:1px solid var(--yellow);border-radius:30px;background:var(--ink);color:white;font:700 13px 'DM Sans';cursor:pointer;transition:transform .2s,background .2s}.read-more:hover{transform:translateY(-2px);background:#292820}
 .read-more .arrow{font-size:17px;transition:transform .2s}
 .read-more[aria-expanded="true"] .arrow{transform:rotate(180deg)}
-.deliverables{border-left:1px solid var(--line);padding:12px 0 12px 30px}.deliverables h3{font-size:11px;letter-spacing:.16em;color:#92700d;margin:0 0 22px}.deliverable{display:flex;gap:12px;align-items:flex-start;margin:0 0 20px;font-size:14px;line-height:1.5}.deliverable b{flex:0 0 23px;width:23px;height:23px;border-radius:50%;background:var(--yellow);display:grid;place-items:center;font-size:13px}.project-details{margin-top:34px;padding-top:30px;border-top:1px solid var(--line)}
+.deliverables{border-left:1px solid var(--line);padding:12px 0 12px 30px;min-width:0}.deliverable span{display:block;max-width:100%}.deliverables h3{font-size:11px;letter-spacing:.16em;color:#92700d;margin:0 0 22px}.deliverable{display:flex;gap:12px;align-items:flex-start;margin:0 0 20px;font-size:14px;line-height:1.5}.deliverable b{flex:0 0 23px;width:23px;height:23px;border-radius:50%;background:var(--yellow);display:grid;place-items:center;font-size:13px}.project-details{grid-column:1/-1;margin-top:10px;padding-top:30px;border-top:1px solid var(--line)}
 .project-details[hidden]{display:none}
 .detail-intro{font-size:16px;line-height:1.8;color:#5f5b53;max-width:850px;margin:0 0 30px}
 .detail-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
@@ -51,7 +51,6 @@ h1 span{color:var(--yellow)}
 footer{border-top:1px solid var(--line);padding-top:24px;margin-top:100px;display:flex;justify-content:space-between;gap:16px;color:var(--muted);font-size:11px;letter-spacing:.1em;text-transform:uppercase}
 @media(max-width:700px){header{height:76px;padding:0 22px}nav{gap:13px;font-size:11px}nav a:nth-child(1),nav a:nth-child(2){display:none}main{min-height:calc(100vh - 76px);padding-top:100px}footer{flex-direction:column}}
 
-.project-entry{display:grid;grid-template-columns:90px 1fr;align-items:center;gap:24px;padding:34px 0;border-bottom:1px solid var(--line)}.project-number{font:600 14px 'Space Grotesk';letter-spacing:.12em;color:#92700d}.project-entry h2{font:600 clamp(26px,4vw,46px)/1.12 'Space Grotesk';letter-spacing:-.055em;margin:0;max-width:850px}@media(max-width:700px){.project-entry{grid-template-columns:42px 1fr;gap:14px;padding:26px 0}}
 </style>
 </head>
 <body>
@@ -93,7 +92,6 @@ footer{border-top:1px solid var(--line);padding-top:24px;margin-top:100px;displa
     <button class="read-more" type="button" aria-expanded="false" aria-controls="whatsapp-details">Read Project Details <span class="arrow" aria-hidden="true">→</span></button>
   </aside>
   <div class="project-details" id="whatsapp-details" hidden>
-    <div class="project-details" id="whatsapp-details" hidden>
       <p class="detail-intro">This project brought WhatsApp Business API setup and automation into the communication workflows of multiple brands. The work covered the end-to-end deployment process across the listed company experiences, including account and API setup, Green Tick verification, and broadcast automation.</p>
       <div class="detail-grid">
         <section class="detail-block">
@@ -117,7 +115,6 @@ footer{border-top:1px solid var(--line);padding-top:24px;margin-top:100px;displa
           <p><strong>Petals Automation:</strong> Petals Automation, Club 19, Energie Gym, and ZYM. <strong>MakerInMe Technologies:</strong> MakerInMe Technologies. Club 19, Energie Gym, and ZYM are listed as brands served through the Petals Automation experience; MakerInMe Technologies is a separate company experience.</p>
         </section>
       </div>
-    </div>
   </div>
 </article>
 </div>
