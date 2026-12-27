@@ -262,6 +262,52 @@ footer{border-top:1px solid var(--line);padding-top:24px;margin-top:100px;displa
     </div>
   </div>
 </article>
+
+<article class="project-entry" style="margin-top:28px">
+  <div class="project-number"><span>PROJECT</span><strong>05</strong><div class="project-icon" aria-label="Voice typing application"><svg viewBox="0 0 80 80" aria-hidden="true"><rect x="27" y="10" width="26" height="42" rx="13" fill="#171713"/><path d="M18 38v5a22 22 0 0 0 44 0v-5M40 65v7M29 72h22" fill="none" stroke="#171713" stroke-width="5" stroke-linecap="round"/><path d="M34 22v17M40 17v27M46 24v13" stroke="#e9bd35" stroke-width="3" stroke-linecap="round"/></svg></div></div>
+  <div class="project-content">
+    <div class="project-kicker">Independent Product · Offline Voice Typing</div>
+    <h2>TTFU — Talk the Fuck Up</h2>
+    <p class="project-summary">Started building TTFU to make everyday computer work easier through voice. It is a privacy-first, offline voice typing application: hold a key, speak naturally, release it, and your words are typed directly into the active application.</p>
+    <div class="company-label" style="margin:0 0 22px">INDEPENDENT PRODUCT · BUILT BY ME</div>
+    <div class="scope">
+      <div class="scope-label">Product principles</div>
+      <div class="scope-items"><span>Offline speech recognition</span><span>Local audio processing</span><span>No cloud transcription</span><span>No paid transcription APIs</span><span>No mandatory accounts</span><span>No audio or transcript history</span><span>Free &amp; open-source core</span></div>
+    </div>
+    <div class="scope" style="margin-top:22px">
+      <div class="scope-label">How it works</div>
+      <div class="scope-items"><span>Hold Right Ctrl</span><span>Speak naturally</span><span>Release to transcribe</span><span>Text appears in the active application</span></div>
+    </div>
+    <div class="scope" style="margin-top:22px">
+      <div class="scope-label">Skills applied</div>
+      <div class="scope-items"><span>Python (Programming Language)</span><span>Speech Recognition</span><span>Artificial Intelligence (AI)</span><span>Desktop Application Development</span><span>GitHub</span></div>
+    </div>
+    <div class="scope" style="margin-top:22px">
+      <div class="scope-label">Source code</div>
+      <div class="scope-items"><span><a href="https://github.com/visali-ai/talk-the-fuck-up" target="_blank" rel="noopener noreferrer">Explore on GitHub ↗</a></span></div>
+    </div>
+  </div>
+  <aside class="deliverables">
+    <h3>WHAT I BUILT</h3>
+    <div class="deliverable"><b>✓</b><span>A working Windows voice typing MVP</span></div>
+    <div class="deliverable"><b>✓</b><span>Push-to-talk recording using Right Ctrl</span></div>
+    <div class="deliverable"><b>✓</b><span>Local speech-to-text processing with Faster-Whisper</span></div>
+    <div class="deliverable"><b>✓</b><span>Direct text insertion into the active application</span></div>
+    <button class="read-more" type="button" aria-expanded="false" aria-controls="ttfu-details">Read Project Details <span class="arrow" aria-hidden="true">→</span></button>
+  </aside>
+  <div class="project-details" id="ttfu-details" hidden>
+    <p class="detail-intro">TTFU began with a simple question: what if people could speak instead of typing everything? The goal was to build one focused tool that captures speech, converts it into text locally and types the result directly wherever the user is working — without a separate transcription screen or manual copy and paste.</p>
+    <div class="detail-grid">
+      <section class="detail-block"><h3>01. The product idea</h3><p>Create a straightforward push-to-talk experience for emails, messages, documents, forms, notes and everyday computer work. Hold a button, speak, release, and continue working.</p></section>
+      <section class="detail-block"><h3>02. Offline-first approach</h3><p>Designed around local speech recognition and audio processing, without relying on cloud transcription services or paid transcription APIs. The product philosophy avoids mandatory accounts and retaining audio or transcript history.</p></section>
+      <section class="detail-block"><h3>03. Technical foundation</h3><p>The initial Windows implementation uses Python, Faster-Whisper for local speech recognition, a locally stored Whisper model, SoundDevice for microphone capture, Tkinter for the desktop interface, and Pynput for keyboard shortcut detection and direct text insertion.</p></section>
+      <section class="detail-block"><h3>04. Push-to-talk workflow</h3><p>Hold Right Ctrl to start recording, speak naturally, and release Right Ctrl to finish. The application captures audio, processes it locally and types the transcription into the active application.</p></section>
+      <section class="detail-block"><h3>05. First working MVP</h3><p>Tested the first working version on a Windows laptop by speaking into the application and confirming that the recognised words appeared directly on screen. Testing included everyday speech and longer sentences, as well as using TTFU to dictate messages into ChatGPT.</p></section>
+      <section class="detail-block"><h3>06. What's next</h3><p>Current priorities include improving accuracy across accents and technical terminology, evaluating speed and resource usage, testing reliability with longer recordings, verifying privacy through implementation review, and preparing a standalone Windows installer.</p></section>
+      <section class="detail-block detail-wide"><h3>Building in public</h3><p>TTFU is an early-stage, free and open-source project. Development is continuing before a tested downloadable Windows release is prepared. <a href="https://github.com/visali-ai/talk-the-fuck-up" target="_blank" rel="noopener noreferrer">Explore the source code on GitHub ↗</a></p></section>
+    </div>
+  </div>
+</article>
 </div>
 <footer><span>Visali Navaraj · AI Projects</span><a href="index.html">Back to portfolio ↗</a></footer>
 </main>
